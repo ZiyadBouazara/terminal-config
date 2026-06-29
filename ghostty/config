@@ -1,0 +1,20 @@
+# Font
+font-family = JetBrains Mono
+font-size = 14
+
+# Appearance
+theme = Banana Blueberry
+background-opacity = 0.65
+background-blur-radius = 20
+window-decoration = false
+
+# Cursor (vim-native feel)
+cursor-style = block
+cursor-style-blink = false
+
+# Behavior
+shell-integration = zsh
+macos-option-as-alt = true
+
+# Scrollback
+scrollback-limit = 10000
